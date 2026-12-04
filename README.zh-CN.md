@@ -11,6 +11,33 @@
 
 ## 代表项目
 
+### [MuJoCo 阻抗控制：Franka FR3](https://github.com/feizaodemon/mujoco-impedance-control)
+
+在 MuJoCo 里仿真 Franka FR3 七轴机械臂，从零用 NumPy 实现力矩级笛卡尔阻抗控制和阻尼最小二乘逆运动学，不依赖 ROS。
+
+<a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="仿真 FR3 在笛卡尔阻抗控制下跟踪八字轨迹，并在 15 N 推力下柔顺让开" width="100%"></a>
+
+<p>
+  <img alt="仿真：八字轨迹 RMS 误差 1.02 mm" src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F%20%C2%B7%20%E5%85%AB%E5%AD%97%E8%BD%A8%E8%BF%B9%20RMS-1.02%20mm-0f9488?style=flat-square">
+  <img alt="仿真：15 N 推力下的位移为设定柔顺度 F/K 的 98%" src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F%20%C2%B7%2015%20N%20%E6%8E%A8%E5%8A%9B-F%2FK%20%E7%9A%84%2098%25-0f9488?style=flat-square">
+  <img alt="仿真：DLS-IK 基线刚度约为 12 倍" src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F%20%C2%B7%20DLS--IK%20%E5%9F%BA%E7%BA%BF-%E5%88%9A%E5%BA%A6%E7%BA%A6%2012%20%E5%80%8D-0f9488?style=flat-square">
+  <img alt="27 个测试、ruff、Python 3.10 到 3.13 的 CI" src="https://img.shields.io/badge/CI-27%20%E4%B8%AA%E6%B5%8B%E8%AF%95%20%C2%B7%20ruff%20%C2%B7%20py3.10%E2%80%933.13-c47a00?style=flat-square">
+</p>
+
+- **从原理实现阻抗控制**：任务空间惯量、按轴缩放的阻尼、加速度前馈、动力学一致零空间里的姿态任务，以及库仑摩擦前馈，在 MuJoCo Menagerie 的 FR3 模型上以 1 kHz 运行。
+- **柔顺度可以量化**：手端受 15 N 推力时让开 18.5 mm，设定柔顺度 F/K 为 18.75 mm。刚性的 DLS-IK + 计算力矩基线跟踪误差相近（RMS 1.21 mm），但只让开 1.5 mm。
+- **如实给出误差来源**：关掉摩擦前馈后误差升到 10.4 mm，说明关节摩擦是主要误差来源；1.0 mm 的结果用的是模型里精确的摩擦参数，属于最好情况。
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-4B5563?style=flat-square">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+<sub>以上数字全部来自 MuJoCo 仿真，未在真机上运行。</sub> [结果与方法（英文）](https://github.com/feizaodemon/mujoco-impedance-control#results)
+
 ### [磁性轨迹机器人交互系统（Magnetic Trajectory Robot Interface）](https://github.com/feizaodemon/magnetic-trajectory-robot-interface)
 
 在磁性画板上或用鼠标画一个符号，系统识别后由操作员确认，确认之后机器人才执行对应任务。
