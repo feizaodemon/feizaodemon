@@ -9,7 +9,34 @@ I build robot software end to end: recognition and supervision logic, Cartesian 
 
 **Case studies of all three projects, including the private ones:** [feizaodemon.github.io/feizaodemon](https://feizaodemon.github.io/feizaodemon/)
 
-## Featured project
+## Featured projects
+
+### [MuJoCo Impedance Control: Franka FR3](https://github.com/feizaodemon/mujoco-impedance-control)
+
+Torque-level Cartesian impedance control and damped-least-squares IK for a simulated 7-DOF Franka FR3, written from scratch in NumPy and MuJoCo, with no ROS.
+
+<p align="center"><a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="Simulated FR3 tracks a figure-eight under Cartesian impedance control and yields to a 15 N push" width="70%"></a></p>
+
+<p>
+  <img alt="Simulation: figure-eight RMS error 1.02 mm" src="https://img.shields.io/badge/sim%20%C2%B7%20figure--eight%20RMS-1.02%20mm-0f9488?style=flat-square">
+  <img alt="Simulation: deflection under 15 N is 98% of the commanded compliance F/K" src="https://img.shields.io/badge/sim%20%C2%B7%2015%20N%20push-98%25%20of%20F%2FK-0f9488?style=flat-square">
+  <img alt="Simulation: the DLS-IK baseline is about 12 times stiffer" src="https://img.shields.io/badge/sim%20%C2%B7%20DLS--IK%20baseline-~12%C3%97%20stiffer-0f9488?style=flat-square">
+  <img alt="27 tests, ruff, CI on Python 3.10 to 3.13" src="https://img.shields.io/badge/CI-27%20tests%20%C2%B7%20ruff%20%C2%B7%20py3.10%E2%80%933.13-c47a00?style=flat-square">
+</p>
+
+- **Impedance from first principles.** Task-space inertia, damping scaled per axis, acceleration feedforward, a posture task in the dynamically consistent nullspace, and Coulomb friction feedforward, all at 1 kHz on the MuJoCo Menagerie FR3.
+- **Compliance you can measure.** Pushed with 15 N, the hand yields 18.5 mm against a commanded F/K of 18.75 mm. A stiff DLS-IK + computed-torque baseline tracks about as well (1.21 mm RMS) but gives way only 1.5 mm.
+- **Honest error budget.** Turning friction feedforward off raises the error to 10.4 mm, so joint friction is the main error source; the 1.0 mm result uses the model's exact friction values and is a best case.
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-4B5563?style=flat-square">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+<sub>All numbers are from MuJoCo simulation, not a real robot.</sub> [Results and method](https://github.com/feizaodemon/mujoco-impedance-control#results)
 
 ### [Magnetic Trajectory Robot Interface](https://github.com/feizaodemon/magnetic-trajectory-robot-interface)
 
