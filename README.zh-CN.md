@@ -95,3 +95,10 @@
   <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 </p>
+
+<sub>AI 辅助开发</sub><br>
+<p>
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square">
+  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square">
+</p>
