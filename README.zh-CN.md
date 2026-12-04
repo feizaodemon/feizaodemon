@@ -15,7 +15,7 @@
 
 在 MuJoCo 里仿真 Franka FR3 七轴机械臂，从零用 NumPy 实现力矩级笛卡尔阻抗控制和阻尼最小二乘逆运动学，不依赖 ROS。
 
-<a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="仿真 FR3 在笛卡尔阻抗控制下跟踪八字轨迹，并在 15 N 推力下柔顺让开" width="100%"></a>
+<p align="center"><a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="仿真 FR3 在笛卡尔阻抗控制下跟踪八字轨迹，并在 15 N 推力下柔顺让开" width="70%"></a></p>
 
 <p>
   <img alt="仿真：八字轨迹 RMS 误差 1.02 mm" src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F%20%C2%B7%20%E5%85%AB%E5%AD%97%E8%BD%A8%E8%BF%B9%20RMS-1.02%20mm-0f9488?style=flat-square">

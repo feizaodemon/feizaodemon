@@ -15,7 +15,7 @@ I build robot software end to end: recognition and supervision logic, Cartesian 
 
 Torque-level Cartesian impedance control and damped-least-squares IK for a simulated 7-DOF Franka FR3, written from scratch in NumPy and MuJoCo, with no ROS.
 
-<a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="Simulated FR3 tracks a figure-eight under Cartesian impedance control and yields to a 15 N push" width="100%"></a>
+<p align="center"><a href="https://github.com/feizaodemon/mujoco-impedance-control"><img src="assets/mujoco-impedance-eight.gif" alt="Simulated FR3 tracks a figure-eight under Cartesian impedance control and yields to a 15 N push" width="70%"></a></p>
 
 <p>
   <img alt="Simulation: figure-eight RMS error 1.02 mm" src="https://img.shields.io/badge/sim%20%C2%B7%20figure--eight%20RMS-1.02%20mm-0f9488?style=flat-square">
