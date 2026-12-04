@@ -28,7 +28,15 @@
 - **确认后才执行**：识别、确认、调度、执行是四个独立的 ROS 节点。只有调度节点能给机器人下指令，而且必须在操作员明确确认之后。
 - **一套遥操作核心，两个后端**：基于阻尼最小二乘逆运动学的 C++ 笛卡尔核心，由 Gazebo 中的 Panda 和 Franka FR3 适配器共用。
 
-ROS1 Noetic · Python · C++ · Gazebo · Docker → [在浏览器里试用识别器](https://feizaodemon.github.io/magnetic-trajectory-robot-interface/) · [设计决策（英文）](https://github.com/feizaodemon/magnetic-trajectory-robot-interface/blob/main/docs/DESIGN_DECISIONS.md)
+<p>
+  <img alt="ROS Noetic" src="https://img.shields.io/badge/ROS%20Noetic-22314E?style=flat-square&logo=ros&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img alt="Gazebo" src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+</p>
+
+[在浏览器里试用识别器](https://feizaodemon.github.io/magnetic-trajectory-robot-interface/) · [设计决策（英文）](https://github.com/feizaodemon/magnetic-trajectory-robot-interface/blob/main/docs/DESIGN_DECISIONS.md)
 
 ## 其他项目
 
@@ -39,7 +47,8 @@ ROS1 Noetic · Python · C++ · Gazebo · Docker → [在浏览器里试用识�
 <td width="50%" valign="top">
 
 **高斯过程力矩补偿**<br>
-<sub>团队科研项目 · ROS 2 · Python</sub>
+<sub>团队科研项目</sub><br>
+<img alt="ROS 2 Humble" src="https://img.shields.io/badge/ROS%202%20Humble-22314E?style=flat-square&logo=ros&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="Franka Panda" src="https://img.shields.io/badge/Franka%20Panda-374151?style=flat-square">
 
 用高斯过程学习 Franka Panda 的关节力矩残差，并把经过缩放和限幅的一小部分预测反馈给阻抗控制器。
 
@@ -49,7 +58,8 @@ ROS1 Noetic · Python · C++ · Gazebo · Docker → [在浏览器里试用识�
 <td width="50%" valign="top">
 
 **机器人操作课程项目**<br>
-<sub>小组项目 · ROS 2 · C++</sub>
+<sub>小组项目</sub><br>
+<img alt="ROS 2 Humble" src="https://img.shields.io/badge/ROS%202%20Humble-22314E?style=flat-square&logo=ros&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img alt="ros2_control" src="https://img.shields.io/badge/ros2__control-22314E?style=flat-square&logo=ros&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
 
 四个 Franka 与 UR5e 项目，每个项目我都参与了代码开发和真机测试：
 
@@ -64,12 +74,24 @@ ROS1 Noetic · Python · C++ · Gazebo · Docker → [在浏览器里试用识�
 
 ## 技术栈
 
+<p align="center">
+  <img alt="ROS, C++, Python, PyTorch, OpenCV, CMake, Docker, Linux, Ubuntu, Git, GitHub Actions, Bash" src="https://skillicons.dev/icons?i=ros,cpp,py,pytorch,opencv,cmake,docker,linux,ubuntu,git,githubactions,bash&perline=12">
+</p>
+
 <p>
-  <img alt="ROS" src="https://img.shields.io/badge/ROS%20%2F%20ROS%202-22314E?style=flat-square&logo=ros&logoColor=white">
+  <img alt="ROS / ROS 2" src="https://img.shields.io/badge/ROS%20%2F%20ROS%202-22314E?style=flat-square&logo=ros&logoColor=white">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Gazebo" src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square">
   <img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-4B5563?style=flat-square">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+  <img alt="ros2_control" src="https://img.shields.io/badge/ros2__control-22314E?style=flat-square&logo=ros&logoColor=white">
+  <img alt="Eigen" src="https://img.shields.io/badge/Eigen-5B6B8C?style=flat-square">
+  <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 </p>
