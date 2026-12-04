@@ -445,7 +445,7 @@ def index_page(L):
 <svg class="loop" viewBox="0 0 400 160" aria-hidden="true"><path d="M20,120 C80,10 160,10 190,80 C220,150 300,150 340,60 C360,20 390,30 385,70"/><circle cx="385" cy="70" r="6"/></svg>
 <p class="kicker">{T("Robot software · control · experiments", "机器人软件 · 控制 · 实验")}</p>
 <h1>{u['name']}</h1>
-<p class="lede">{T("I build robot software end to end: recognition and supervision logic, Cartesian and torque controllers on Franka arms, and the experiments and tests that show whether they work.", "我做端到端的机器人软件：识别与监督逻辑、Franka 机械臂上的笛卡尔控制和力矩控制，以及验证它们是否真正有效的实验和测试。")}</p>
+<p class="lede">{T("I build robot manipulation software end to end: recognition and supervisory logic, Cartesian and torque controllers for Franka arms, and the tests and real-robot experiments that measure whether they work.", "专注端到端机械臂软件开发：覆盖识别与监督逻辑、Franka 机械臂的笛卡尔与力矩控制，以及用于定量验证的仿真测试与真机实验。")}</p>
 <div class="actions"><a class="btn primary" href="{DEMO}">{T("Try the gesture recognizer", "在线试用手势识别器")}</a><a class="btn" href="{GH}">GitHub</a></div>
 </section>
 <section><h2>{T("Case studies", "项目案例")}</h2>
